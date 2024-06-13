@@ -1,48 +1,3 @@
-<!-----
-
-You have some errors, warnings, or alerts. If you are using reckless mode, turn it off to see inline alerts.
-* ERRORs: 0
-* WARNINGs: 0
-* ALERTS: 6
-
-Conversion time: 2.296 seconds.
-
-
-Using this Markdown file:
-
-1. Paste this output into your source file.
-2. See the notes and action items below regarding this conversion run.
-3. Check the rendered output (headings, lists, code blocks, tables) for proper
-   formatting and use a linkchecker before you publish this page.
-
-Conversion notes:
-
-* Docs to Markdown version 1.0β36
-* Thu Jun 13 2024 09:34:12 GMT-0700 (PDT)
-* Source doc: OCEAN-ICE-Deliverable-D1.4
-* Tables are currently converted to HTML tables.
-* This document has images: check for >>>>>  gd2md-html alert:  inline image link in generated source and store images to your server. NOTE: Images in exported zip file from Google Docs may not appear in  the same order as they do in your doc. Please check the images!
-
-
-WARNING:
-You have 4 H1 headings. You may want to use the "H1 -> H2" option to demote all headings by one level.
-
------>
-
-
-<p style="color: red; font-weight: bold">>>>>>  gd2md-html alert:  ERRORs: 0; WARNINGs: 1; ALERTS: 6.</p>
-<ul style="color: red; font-weight: bold"><li>See top comment block for details on ERRORs and WARNINGs. <li>In the converted Markdown or HTML, search for inline alerts that start with >>>>>  gd2md-html alert:  for specific instances that need correction.</ul>
-
-<p style="color: red; font-weight: bold">Links to alert messages:</p><a href="#gdcalert1">alert1</a>
-<a href="#gdcalert2">alert2</a>
-<a href="#gdcalert3">alert3</a>
-<a href="#gdcalert4">alert4</a>
-<a href="#gdcalert5">alert5</a>
-<a href="#gdcalert6">alert6</a>
-
-<p style="color: red; font-weight: bold">>>>>> PLEASE check and correct alert issues and delete this message and the inline alerts.<hr></p>
-
-
 **Ocean Cryosphere** **Exchanges in Antarctica: **
 
 **Impacts on Climate and the Earth system**
@@ -52,10 +7,6 @@ Gridded European circumpolar sea ice production fluxes
 Deliverable D1.4
 
 
-
-<p id="gdcalert1" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image1.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert2">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
 ![alt_text](images/image1.png "image_tooltip")
 
 
@@ -63,10 +14,6 @@ Deliverable D1.4
 <table>
   <tr>
    <td>
-
-<p id="gdcalert2" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image2.jpg). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert3">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
 <img src="images/image2.jpg" width="" alt="alt_text" title="image_tooltip">
 
    </td>
@@ -108,15 +55,15 @@ Lars Kaleschke, Andreas Preußer, Christian Haas
 
 
 
-# 1.Publishable summary
+## 1.Publishable summary
 
 This deliverable is a new dataset of sea ice production (SIP) in Antarctic coastal polynyas, critical regions for sea ice formation and dense water formation. Using Earth Observation data and atmospheric reanalysis, we use a heat budget method to estimate the SIP. We use sea ice concentration (SIC) from passive microwave sensors and ECMWF ERA5 reanalysis for near-surface wind speed and surface air temperature. Comparison against previous literature shows broad consistency in spatial patterns and magnitude of ice production, with notable variations across larger polynyas. Despite simplifications and thereby increased uncertainties in the absolute ice production values, the data set provides valuable insights into the dynamics and variability of Antarctic polynya SIP for the period 1992-2023.
 
 
-# 2.Work performed and main achievements
+## 2.Work performed and main achievements
 
 
-## 2.1 Description of the work performed
+### 2.1 Description of the work performed
 
 Antarctic coastal polynyas play a crucial role for sea ice production (SIP), which is closely linked to the formation of dense water (e.g. Barber and Massom, 2007). Various methods have previously been developed to derive the SIP from Earth Observation data combined with atmospheric reanalysis. The most commonly used approach is a heat budget (HB) method, which relates the sea ice growth to heat loss at the ocean-ice-atmosphere interface. The different methods differ mainly by the use of different sea ice parameters, the thin sea ice thickness (SIT) or sea ice concentration (SIC), as well as reanalysis products and the parameterization of heat fluxes (e.g. Tamura et al. 2016,  Macdonal et al. 2023).
 
@@ -147,18 +94,10 @@ Table 1 provides a summary of the annual cumulative SIP for selected coastal pol
 In summary, we delivered a new SIP data set that is broadly consistent with previous estimates from the same sensor family (SSM/I) and covers a long time period suitable for ocean and climate studies. We emphasise that the absolute values of the SIP estimates have large uncertainties but that the interannual and seasonal variability are useful parameters for various applications (e.g. Tamura et al. 2016). Estimates from other sensors and with other methods differ more (e.g. Lin et al. 2023).
 
 
-
-<p id="gdcalert3" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image3.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert4">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
 ![alt_text](images/image3.png "image_tooltip")
 
 
 _Fig. 1: Content of the NetCDF SIP product, dimensions, coordinates, variables and attributes._
-
-
-
-<p id="gdcalert4" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image4.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert5">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
 
 
 ![alt_text](images/image4.png "image_tooltip")
@@ -167,18 +106,10 @@ _Fig. 1: Content of the NetCDF SIP product, dimensions, coordinates, variables a
 _Fig 2. Map of annual SIP, averaged over 1992-2023, based on the SSMI ASI ice concentration and ERA5 wind speed and surface air temperature. Some selected polynyas are shown with their corresponding colour-coded polygons (own approximations). The SIP colour scale was designed to match Fig 3 in Oshima et al. (2016) for a direct comparison. _
 
 
-
-<p id="gdcalert5" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image5.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert6">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
 ![alt_text](images/image5.png "image_tooltip")
 
 
 _Fig 3. Monthly sea ice production for selected polynyas, based on the SSMI ASI ice concentration and ERA5 wind speed and surface air temperature. The solid line is the mean averaged over 1992-2023, the error bar indicates the standard deviation of the interannual changes. _
-
-
-
-<p id="gdcalert6" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image6.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert7">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
 
 
 ![alt_text](images/image6.png "image_tooltip")
@@ -317,7 +248,7 @@ Pease, C. H. (1987), The size of wind-driven coastal polynyas, J. Geophys. Res.,
 Tamura, T., Ohshima, K. I., Markus, T., Cavalieri, D. J., Nihashi, S., & Hirasawa, N. (2007). Estimation of Thin Ice Thickness and Detection of Fast Ice from SSM/I Data in the Antarctic Ocean. Journal of Atmospheric and Oceanic Technology, 24(10), 1757–1772. doi:10.1175/jtech2113.1 
 
 
-## 2.3 Open Science
+### 2.3 Open Science
 
 The Python codes to generate the SIP data from SSM/I SIC and ERA5 input data are provided for full transparency and reproducibility of the results. 
 
@@ -326,17 +257,17 @@ ASI SSM/I sea ice concentration data used as input are available at IFREMER/CERS
 ECMWF ERA5 hourly data on single levels from 1940 to present https://doi.org/10.24381/cds.adbb2d47
 
 
-# 3. Results
+## 3. Results
 
 
-## 3.1 Achieved results
+### 3.1 Achieved results
 
 _Results of the project need to be encoded carefully. Results are what is generated _during_ the project implementation. This may include, for example, know-how, innovative solutions, algorithms, proof of feasibility, new business models, policy recommendations, guidelines, prototypes, demonstrators, databases, trained researchers, new infrastructures, networks, etc._
 
 _Please describe your results here below._
 
 
-## 3.3 Datasets
+### 3.3 Datasets
 
 
 <table>
@@ -394,7 +325,7 @@ _Please describe your results here below._
 
 
 
-## 3.4 Other results
+### 3.4 Other results
 
 _Other results are “software, workflows, protocols, prototypes and other”._
 
@@ -526,10 +457,10 @@ _For each of these, we need the following information._
 
 
 
-# 4. Impact
+## 4. Impact
 
 
-## 4.1 Contribution to the project objectives
+### 4.1 Contribution to the project objectives
 
 **O1: Reduce the spatial and knowledge gaps in ocean observations around Antarctica.**
 
