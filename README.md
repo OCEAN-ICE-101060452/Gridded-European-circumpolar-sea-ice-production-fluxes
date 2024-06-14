@@ -66,7 +66,7 @@ Here we use the SIC derived from passive microwave sensors with the wind speed a
 
 The selection of the ice concentration product considers on the one hand that a reasonable high spatial resolution is needed to resolve the relatively small scale coastal polynyas, and on the other hand that a long consistent time series is required for climatological applications. For these reasons, we chose an SSM/I-based SIC product, which utilises the 85 GHz channels to provide a rather coarse spatial resolution of 12.5 km at the benefit of a long time series. The 85 GHz SSM/I data has been available since the end of 1991. The specific data product is generated at CERSAT/IFREMER using the ASI algorithm (Kaleschke et al., 2001, Ezrathy et al. 2007). The same method could also be used with the AMSR-E/AMSR-2 sensors with similar results (e.g. MacDonald et al., 2023) at higher resolution (6.25 km for AMSR-E, and  3.125 km for AMSR-2), but only since 2001 with a data gap between AMSR-E and AMSR-2 in 2012. Since the need for a long data set for climatological applications predominates, we choose the specific 85 GHz SSM/I product here. Other SSMI/I SIC products covering an even longer period since 1978 could also be used, but with significantly poorer spatial resolution, which is strongly limiting the observation of smaller polynyas.
 
-We use the wind speed (_ws_) and air temperature (_t2m_) from ERA5 to calculate the heat loss over the ice-free ocean at the freezing point. Daily averages (_Δt _= 1 day) were calculated from hourly surface level data and interpolated on the same 12.5 km polar stereographic grid as the SIC product. The resulting SIP was calculated from the product of 1-SIC and FR(_t2m,ws_) for each grid pixel (_x,y_) and time step _t_.
+We use the wind speed (_ws_) and air temperature (_t2m_) from ERA5 to calculate the heat loss over the ice-free ocean at the freezing point. Daily averages (_Δt_= 1 day) were calculated from hourly surface level data and interpolated on the same 12.5 km polar stereographic grid as the SIC product. The resulting SIP was calculated from the product of 1-SIC and FR(_t2m,ws_) for each grid pixel (_x,y_) and time step _t_.
 
 _SIP(t,x,y) = ( 1 - SIC ) * FR * Δt_
 
@@ -251,6 +251,105 @@ ASI SSM/I sea ice concentration data used as input are available at IFREMER/CERS
 
 ECMWF ERA5 hourly data on single levels from 1940 to present https://doi.org/10.24381/cds.adbb2d47
 
+
+
+# 3. Results
+
+
+## 3.1 Achieved results
+
+_Results of the project need to be encoded carefully. Results are what is generated _during_ the project implementation. This may include, for example, know-how, innovative solutions, algorithms, proof of feasibility, new business models, policy recommendations, guidelines, prototypes, demonstrators, databases, trained researchers, new infrastructures, networks, etc._
+
+_Please describe your results here below._
+
+
+## 3.3 Datasets
+
+
+<table>
+  <tr>
+   <td>PID
+<p>
+(type of persistent identifier)
+   </td>
+   <td>Type of PID
+   </td>
+   <td>Brief description of the dataset
+   </td>
+   <td>URL to repository
+   </td>
+   <td>Comments
+   </td>
+  </tr>
+  <tr>
+   <td> <a href="https://doi.org/10.5281/zenodo.11652686">https://doi.org/10.5281/zenodo.11652686</a>
+   </td>
+   <td>DOI
+   </td>
+   <td>NetCDF file, csv examples, code and documentation
+   </td>
+   <td>https://gitlab.awi.de/ocean-ice/deliverable
+   </td>
+   <td>
+   </td>
+  </tr>
+</table>
+
+
+Citation:
+
+Kaleschke, L. (2024). EU project OCEAN:ICE Deliverable: D1.4 Gridded European circumpolar sea ice production fluxes [Data set]. Zenodo. [https://doi.org/10.5281/zenodo.11652686](https://doi.org/10.5281/zenodo.11652686)
+
+
+## 3.4 Other results
+
+_Other results are “software, workflows, protocols, prototypes and other”._
+
+_For each of these, we need the following information._
+
+
+<table>
+  <tr>
+   <td>Type of result
+   </td>
+   <td>Does the result underpin a publication?
+   </td>
+   <td>Brief description of the other result
+   </td>
+   <td>If the result is needed to validate the conclusions of a publication, briefly describe the provisions whereby you intend to make your output available, either in digital or in physical form:
+   </td>
+   <td>Type of persistent identifier PID
+   </td>
+   <td>URL to repository landing page for the result service/webpage hosting the result (if available)
+   </td>
+   <td>Has this result been made available in open access immediately upon deposit?
+   </td>
+   <td>What licence is the result licensed under?
+   </td>
+   <td>Linked result
+   </td>
+  </tr>
+  <tr>
+   <td><em>Software and workflow</em>
+   </td>
+   <td><em>Not yet</em>
+   </td>
+   <td><em>Software and documentation for full reproducibility of results</em>
+   </td>
+   <td><em>n/a</em>
+   </td>
+   <td><em>DOI</em>
+   </td>
+   <td><a href="https://doi.org/10.5281/zenodo.11652686">https://doi.org/10.5281/zenodo.11652686</a>
+   </td>
+   <td><em>yes</em>
+   </td>
+   <td><em>MIT</em>
+   </td>
+   <td><em>n/a</em>
+   </td>
+  </tr>
+</table>
 
 
 # 4. Impact
