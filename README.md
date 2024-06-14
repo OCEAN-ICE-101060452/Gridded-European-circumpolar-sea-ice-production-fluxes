@@ -101,13 +101,13 @@ _Fig. 1: Content of the NetCDF SIP product, dimensions, coordinates, variables a
 _Fig 2. Map of annual SIP, averaged over 1992-2023, based on the SSMI ASI ice concentration and ERA5 wind speed and surface air temperature. Some selected polynyas are shown with their corresponding colour-coded polygons (own approximations). The SIP colour scale was designed to match Fig 3 in Oshima et al. (2016) for a direct comparison._
 
 
-![alt_text](images/image5.png "image_tooltip")
+![alt_text](images/image6.png "image_tooltip")
 
 
 _Fig 3. Monthly sea ice production for selected polynyas, based on the SSMI ASI ice concentration and ERA5 wind speed and surface air temperature. The solid line is the mean averaged over 1992-2023, the error bar indicates the standard deviation of the interannual changes._
 
 
-![alt_text](images/image6.png "image_tooltip")
+![alt_text](images/image5.png "image_tooltip")
 
 
 _Fig. 4. Time series of annual SIP for the Amundsen polynya with two linear trend lines. The trend over the period 1992-2013 is statistically significant (p=0.003) while it is not significant (p=0.3) over the longer period 1992-2023._
