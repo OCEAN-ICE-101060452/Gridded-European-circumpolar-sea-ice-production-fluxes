@@ -1,11 +1,6 @@
 
 # Gridded European circumpolar sea ice production fluxes Deliverable D1.4
 
-**Ocean Cryosphere** **Exchanges in Antarctica: **
-
-**Impacts on Climate and the Earth system**
-
-
 ![alt_text](images/image1.png "image_tooltip")
 
 
@@ -24,30 +19,31 @@
 </table>
 
 
-**About this document**
+## About this document
 
-**Deliverable: **D1.4 Gridded European circumpolar sea ice production fluxes
+Deliverable: D1.4 Gridded European circumpolar sea ice production fluxes
 
-**Work Package:** WP1 Subpolar circulation, heat delivery and water mass Export
+## Work Package: WP1 Subpolar circulation, heat delivery and water mass Export
 
-**Delivery date: **July 2024 (month 21)
+ Delivery date: July 2024 (month 21)
 
-**Type of document:** Report 
+ Type of document: Report 
 
-**Dissemination level:** Public 
+## Dissemination level: Public 
 
-**Lead beneficiary and author:** PP3_ Alfred-Wegener-Institut Helmholtz-Zentrum Für Polar- Und Meeresforschung (AWI), Markus Janout
+## Lead beneficiary and author: Alfred-Wegener-Institut Helmholtz-Zentrum Für Polar- Und Meeresforschung (AWI), Markus Janout
 
-**Contributors (Researchers involved in the deliverable)**: 
+## Contributors (Researchers involved in the deliverable): 
 
-PP3 - Alfred-Wegener-Institut Helmholtz-Zentrum Für Polar- Und Meeresforschung (AWI):  \
+Alfred-Wegener-Institut Helmholtz-Zentrum Für Polar- Und Meeresforschung (AWI):  \
 Lars Kaleschke, Andreas Preußer, Christian Haas
 
-**Cover sheet:** Mean sea ice production flux [m/year] over the period 1992-2023 derived from SSM/I sea ice concentration and ERA5 reanalysis. Credit: Lars Kaleschke / AWI Bremerhaven, July 2024.
+## Cover sheet 
+Mean sea ice production flux [m/year] over the period 1992-2023 derived from SSM/I sea ice concentration and ERA5 reanalysis. Credit: Lars Kaleschke / AWI Bremerhaven, July 2024.
 
 
 
-**Table of contents**
+# Table of contents
 
 
 [TOC]
@@ -102,13 +98,13 @@ _Fig. 1: Content of the NetCDF SIP product, dimensions, coordinates, variables a
 ![alt_text](images/image4.png "image_tooltip")
 
 
-_Fig 2. Map of annual SIP, averaged over 1992-2023, based on the SSMI ASI ice concentration and ERA5 wind speed and surface air temperature. Some selected polynyas are shown with their corresponding colour-coded polygons (own approximations). The SIP colour scale was designed to match Fig 3 in Oshima et al. (2016) for a direct comparison. _
+_Fig 2. Map of annual SIP, averaged over 1992-2023, based on the SSMI ASI ice concentration and ERA5 wind speed and surface air temperature. Some selected polynyas are shown with their corresponding colour-coded polygons (own approximations). The SIP colour scale was designed to match Fig 3 in Oshima et al. (2016) for a direct comparison._
 
 
 ![alt_text](images/image5.png "image_tooltip")
 
 
-_Fig 3. Monthly sea ice production for selected polynyas, based on the SSMI ASI ice concentration and ERA5 wind speed and surface air temperature. The solid line is the mean averaged over 1992-2023, the error bar indicates the standard deviation of the interannual changes. _
+_Fig 3. Monthly sea ice production for selected polynyas, based on the SSMI ASI ice concentration and ERA5 wind speed and surface air temperature. The solid line is the mean averaged over 1992-2023, the error bar indicates the standard deviation of the interannual changes._
 
 
 ![alt_text](images/image6.png "image_tooltip")
