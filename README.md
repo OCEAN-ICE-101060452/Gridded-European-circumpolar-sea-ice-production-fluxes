@@ -1,7 +1,7 @@
 
 # Gridded European circumpolar sea ice production fluxes Deliverable D1.4
 
-![alt_text](images/image1.png "image_tooltip")
+![alt_text](images/image4.png "image_tooltip")
 
 
 
@@ -95,7 +95,7 @@ In summary, we delivered a new SIP data set that is broadly consistent with prev
 _Fig. 1: Content of the NetCDF SIP product, dimensions, coordinates, variables and attributes._
 
 
-![alt_text](images/image4.png "image_tooltip")
+![alt_text](images/image1.png "image_tooltip")
 
 
 _Fig 2. Map of annual SIP, averaged over 1992-2023, based on the SSMI ASI ice concentration and ERA5 wind speed and surface air temperature. Some selected polynyas are shown with their corresponding colour-coded polygons (own approximations). The SIP colour scale was designed to match Fig 3 in Oshima et al. (2016) for a direct comparison._
